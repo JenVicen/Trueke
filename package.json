@@ -1,0 +1,12 @@
+{
+  "name":"trueke",
+  "private":true,
+  "scripts": {
+    "bootstrap": "node ./scripts/bootstrap.js",
+    "dev": "concurrently \"npm:dev:services\" \"npm:dev:web\"",
+    "dev:services": "cd services && npm run dev",
+    "dev:web": "cd web && npm run dev"
+  },
+  "devDependencies": { "concurrently": "^8.0.0" }
+}
+
